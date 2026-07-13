@@ -2,11 +2,11 @@
 
 **A deterministic grounding layer that lets AI systems reason about cybersecurity without hallucination.**
 
-KGCS (Knowledge Graph for CyberSecurity) agents answer by following an explicit causal chain through a knowledge graph built from ten authoritative sources — never by guessing:
+KGCS (Knowledge Graph for CyberSecurity) agents answer by following an explicit causal chain through a knowledge graph built from ten authoritative sources — never by guessing.
 
-```
-CPE → CVE/CVSS → CWE → CAPEC → ATT&CK → {D3FEND, CAR, SHIELD, ENGAGE}
-```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ariadna-KGCS/.github/main/profile/assets/causal-chain.svg" alt="The KGCS causal chain: CPE → CVE/CVSS → CWE → CAPEC → ATT&amp;CK → {D3FEND, CAR, SHIELD, ENGAGE}" width="920"/>
+</p>
 
 The name is Ariadne's thread — the guide through the labyrinth. And hidden in plain sight: **AR·IA·DNA** — the DNA of grounded AI reasoning.
 
