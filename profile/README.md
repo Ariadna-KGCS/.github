@@ -4,7 +4,7 @@
 
 KGCS (Knowledge Graph for CyberSecurity) agents answer by following an explicit causal chain through a knowledge graph built from ten authoritative sources — never by guessing.
 
-<p align="center">
+<p align="left">
   <img src="https://raw.githubusercontent.com/Ariadna-KGCS/.github/main/profile/assets/causal-chain.svg" alt="The KGCS causal chain: CPE → CVE/CVSS → CWE → CAPEC → ATT&amp;CK → {D3FEND, CAR, SHIELD, ENGAGE}" width="920"/>
 </p>
 
@@ -20,8 +20,14 @@ Every answer is a traversal. A platform (CPE) is linked to its vulnerabilities (
 |---|---|
 | [kgcs-spec](https://github.com/Ariadna-KGCS/kgcs-spec) | **The KGCS standard** — OWL ontology, SHACL shapes, mappings and machine-readable contracts. Everything else pins a released version of this repo. |
 | [kgcs-pipeline](https://github.com/Ariadna-KGCS/kgcs-pipeline) | **ETL pipeline** — downloads the NVD/MITRE sources and builds the Neo4j graph in causal-chain order. Start here to deploy KGCS locally. |
+| [kgcs-server](https://github.com/Ariadna-KGCS/kgcs-server) | **Grounded query layer** — schema-driven Systems/Offensive/Defensive agents, orchestrator, and an MCP path so any MCP-capable AI assistant (e.g. Claude) can query the graph directly. See `docs/mcp/install-guide.md`. |
+| [kgcs-explorer](https://github.com/Ariadna-KGCS/kgcs-explorer) | **Interactive graph explorer** — schema browser, entity search, causal-chain traversal and rankings over a loaded KGCS graph. |
 
-More components (query server with schema-driven agents, infrastructure, graph explorer) are being prepared for release.
+More components (deployment infrastructure) are being prepared for release.
+
+## Query it with your own AI assistant
+
+`kgcs-server`'s [install guide](https://github.com/Ariadna-KGCS/kgcs-server/blob/main/docs/mcp/install-guide.md) walks through connecting a local Neo4j instance to an MCP-capable assistant (e.g. Claude Desktop) via the generic Cypher MCP server — no hosted instance, everything runs on your machine. Two included tutorials show what a grounded traversal looks like end to end: a [SOC investigation](https://github.com/Ariadna-KGCS/kgcs-server/blob/main/docs/mcp/soc-investigation-tutorial.md) and a full [incident lifecycle](https://github.com/Ariadna-KGCS/kgcs-server/blob/main/docs/mcp/incident-lifecycle-tutorial.md) walkthrough (CVE-2021-44228 / Log4Shell, through the NIST SP 800-61 phases).
 
 ## Research
 
