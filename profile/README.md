@@ -2,7 +2,7 @@
 
 **A deterministic grounding layer that lets AI systems reason about cybersecurity without hallucination.**
 
-KGCS (Knowledge Graph for CyberSecurity) agents answer by following an explicit causal chain through a knowledge graph built from ten authoritative sources — never by guessing.
+KGCS (Knowledge Graph for CyberSecurity) agents answer by following an explicit causal chain through a knowledge graph built from 13 published sources (the ten standards of the chain, plus the KEV, EPSS and ATLAS datasets) — never by guessing.
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/Ariadna-KGCS/.github/main/profile/assets/causal-chain.svg" alt="The KGCS causal chain: CPE → CVE/CVSS → CWE → CAPEC → ATT&amp;CK → {D3FEND, CAR, SHIELD, ENGAGE}" width="920"/>
@@ -19,7 +19,7 @@ Every answer is a traversal. A platform (CPE) is linked to its vulnerabilities (
 | Repo | What it is |
 |---|---|
 | [kgcs-spec](https://github.com/Ariadna-KGCS/kgcs-spec) | **The KGCS standard** — OWL ontology, SHACL shapes, mappings and machine-readable contracts. Everything else pins a released version of this repo. |
-| [kgcs-pipeline](https://github.com/Ariadna-KGCS/kgcs-pipeline) | **ETL pipeline** — downloads the NVD/MITRE sources and builds the Neo4j graph in causal-chain order. Start here to deploy KGCS locally. |
+| [kgcs-pipeline](https://github.com/Ariadna-KGCS/kgcs-pipeline) | **ETL pipeline** — downloads the sources (NVD, MITRE, KEV, EPSS) and builds the Neo4j graph in causal-chain order. Start here to deploy KGCS locally. |
 | [kgcs-server](https://github.com/Ariadna-KGCS/kgcs-server) | **Grounded query layer** — schema-driven Systems/Offensive/Defensive agents, orchestrator, and an MCP path so any MCP-capable AI assistant (e.g. Claude) can query the graph directly. See `docs/mcp/install-guide.md`. |
 | [kgcs-explorer](https://github.com/Ariadna-KGCS/kgcs-explorer) | **Interactive graph explorer** — schema browser, entity search, causal-chain traversal and rankings over a loaded KGCS graph. |
 
@@ -49,7 +49,7 @@ python run_all_etl.py    # requires a running Neo4j instance (2026.05.x; Communi
 
 ## Research
 
-KGCS v1.0 is a frozen, reproducible baseline — and the subject of ongoing research. Work in progress explores the next version of the spec: extending the causal chain with prioritization and exploitation-evidence signals (KEV, EPSS, SSVC), richer vulnerability semantics (CVE 5.x, VEX) and detection-layer standards (OCSF, Sigma), while deprecating sources that are no longer maintained upstream. Future spec versions will land here as versioned successors — the v1.0 artifacts stay frozen. A companion paper on grounded (neurosymbolic) AI reasoning over the graph is in preparation; a preprint will be linked here when available.
+KGCS v1.0 is a frozen, reproducible baseline — and the subject of ongoing research. The decision layer (KEV, EPSS, SSVC) and the ATLAS matrix are already released as versioned successors (kgcs-spec v1.2.0; latest tag v1.2.1) — the v1.0 artifacts stay frozen. Work in progress explores richer vulnerability semantics (CVE 5.x, VEX) and detection-layer standards (OCSF, Sigma). Future spec versions will land here as versioned successors. A companion paper on grounded (neurosymbolic) AI reasoning over the graph is in preparation; a preprint will be linked here when available.
 
 ## License
 
