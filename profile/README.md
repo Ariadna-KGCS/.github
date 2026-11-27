@@ -23,7 +23,7 @@ KGCS holds published, reproducible sources only, and changes only with a new bui
 
 ## Current release
 
-| | |
+| Component | Release |
 |---|---|
 | Standard | [`kgcs-spec` v1.2.1](https://github.com/Ariadna-KGCS/kgcs-spec/releases/tag/v1.2.1) |
 | Pipeline | [`kgcs-pipeline` v1.2.1](https://github.com/Ariadna-KGCS/kgcs-pipeline/releases/tag/v1.2.1) |
