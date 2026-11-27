@@ -5,7 +5,7 @@
 KGCS (Knowledge Graph for CyberSecurity) agents answer by following an explicit causal chain through a knowledge graph built from 13 published sources (the ten standards of the chain, plus the KEV, EPSS and ATLAS datasets) — never by guessing.
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/Ariadna-KGCS/.github/main/profile/assets/causal-chain.svg" alt="The KGCS causal chain: CPE → CVE/CVSS → CWE → CAPEC → ATT&amp;CK → {D3FEND, CAR, SHIELD, ENGAGE}" width="920"/>
+  <img src="https://raw.githubusercontent.com/Ariadna-KGCS/.github/main/profile/assets/causal-chain.svg" alt="The KGCS causal chain: CPE → CVE/CVSS → CWE → CAPEC → ATT&amp;CK → {D3FEND, CAR, SHIELD, ENGAGE}. Beside it, unlit: KEV, EPSS and SSVC hang from CVE; ATLAS is a parallel matrix adapted from ATT&amp;CK." width="920"/>
 </p>
 
 The name is Ariadne's thread — the guide through the labyrinth. And hidden in plain sight: **AR·IA·DNA** — the DNA of grounded AI reasoning.
